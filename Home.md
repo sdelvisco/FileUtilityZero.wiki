@@ -1,0 +1,3 @@
+Welcome to the FileUtilityZero wiki!
+
+This is definitely a work in progress. Github seems to add to the work...
